@@ -3,7 +3,7 @@
 <p align="center">Computer science student · full-stack web developer · Tanta, Egypt</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/%D8%A7%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1-65a6b6331"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/ahmed-abdelzahereid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ## About me
@@ -95,4 +95,4 @@ A furniture store front end, built from a design into a working page.
 
 ## Contact
 
-- LinkedIn: [Ahmed Abdelzaher](https://www.linkedin.com/in/%D8%A7%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1-65a6b6331)
+- LinkedIn: [Ahmed Abdelzaher](https://www.linkedin.com/in/ahmed-abdelzahereid)
