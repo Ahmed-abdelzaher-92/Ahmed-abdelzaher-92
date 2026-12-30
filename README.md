@@ -12,7 +12,7 @@ I'm a computer science student in Tanta, Egypt, and I build web applications end
 
 Most of what I know comes from finishing real projects rather than following tutorials. The biggest one is a real-estate management system for a small office: three roles, listings with photos and video, purchase requests that move through named stages, contracts, installment plans and receipts, with an Arabic and English interface. It is deployed, and anyone can try it.
 
-I also write Python when the problem is algorithms: search and pathfinding, and computer graphics where every line, circle and curve is drawn by code I wrote instead of a library call.
+I also use Python for search algorithms and pathfinding, and for computer graphics, where I implement lines, circles and curves from scratch instead of relying on library functions.
 
 ## Tech stack
 
